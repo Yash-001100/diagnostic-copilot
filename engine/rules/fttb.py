@@ -1,0 +1,1 @@
+"""Define FTTB diagnostic rules."""

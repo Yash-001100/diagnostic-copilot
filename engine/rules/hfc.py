@@ -1,0 +1,1 @@
+"""Define HFC diagnostic rules."""
