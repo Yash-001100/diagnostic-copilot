@@ -1,0 +1,1 @@
+"""Define FTTP diagnostic rules."""

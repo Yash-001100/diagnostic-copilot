@@ -1,0 +1,1 @@
+"""Generate synthetic practice scenarios."""
